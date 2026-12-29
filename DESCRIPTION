@@ -1,0 +1,57 @@
+Package: genmeananalysis
+Type: Package
+Title: Generation Mean Analysis in Plant Breeding
+Version: 1.0.0
+Authors@R: 
+  c(
+    person(
+      "Blesson B.", "Varghese",
+      email = "blessonvarghese1234@gmail.com",
+      role = c("aut", "cre")
+    ),
+    person(
+      "Niji", "M S",
+      email = "niji.ms1000@gmail.com",
+      role = "aut"
+    ),
+    person(
+      "Anu", "J Prakash",
+      email = "anujprakash664@gmail.com",
+      role = "aut"
+    ),
+    person(
+      "Sruthi", "T",
+      email = "sruthithalikayil@gmail.com ",
+      role = "aut"
+    ),
+    person(
+      "Jith", "S S",
+      email = "jithsslive@gmail.com",
+      role = "aut"
+    )
+  )
+Description: Performs biometrical genetics analysis using Generation Mean Analysis (GMA). 
+    Includes generation summary statistics, Mather's scaling tests (A, B, C, D, D_F3), 
+    Cavalli's Joint Scaling Test via Weighted Least Squares (WLS), 3-parameter, 5-parameter, 
+    and 6-parameter genetic model fit estimations (m, d, h, i, j, l), observed vs. expected 
+    generation means comparison, Chi-square goodness-of-fit testing, and high-quality 
+    publication ready visualizer functions. For more details refer Singh (1984) <doi:10.1038/hdy.1984.76> 
+    and Hayman (1958) <doi:10.1038/hdy.1958.36>.
+License: GPL-3
+Encoding: UTF-8
+RoxygenNote: 7.3.2
+Imports: ggplot2, stats, grDevices
+Suggests: readxl, testthat (>= 3.0.0)
+Config/testthat/edition: 3
+Depends: R (>= 3.5)
+LazyData: true
+NeedsCompilation: no
+Packaged: 2026-12-01 17:16:13 UTC; bejoy
+Author: Blesson B. Varghese [aut, cre],
+  Niji M S [aut],
+  Anu J Prakash [aut],
+  Sruthi T [aut],
+  Jith S S [aut]
+Maintainer: Blesson B. Varghese <blessonvarghese1234@gmail.com>
+Repository: CRAN
+Date/Publication: 2026-12-29 13:50:02 UTC

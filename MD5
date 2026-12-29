@@ -1,0 +1,15 @@
+74af6a8cbe8d76d548d3947524a20a70 *DESCRIPTION
+331bbe0683daf9d7b89d7f27fc0f3c19 *NAMESPACE
+d23c2a150bb614b1d7c8854e26412f71 *R/data.R
+b507e0eae94b25e15c725c5b766559b8 *R/genmeananalysis.R
+17a690bde7d0d4bc391746078994bcab *README.md
+16d573ecc540903a308039fc1abb3b6e *data/data.rda
+68a7a49dc7edea5c0edbd6e1c529ef67 *inst/WORDLIST
+46b8487a7472b009db539f5452a257a9 *man/data.Rd
+606398c12012638da2117edf8d3f3fd2 *man/gen_summary.Rd
+75ed2dfd465f37016159fcea0e5f4e0c *man/generation_mean_fit.Rd
+f1362ddd37c1e0ee88f5c95e06fe9452 *man/joint_scaling.Rd
+14e69ecb2d3d6e13c1a8058e64cdc1e5 *man/parameter_fit.Rd
+00969cb3d291dec3b4a1a69b98da236c *man/plot_gen_summary.Rd
+084527af507fa72b50414769739ed813 *man/plot_scaling_test.Rd
+e2a19b9003a399aacfdead697f43d315 *man/scaling_test.Rd
